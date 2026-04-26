@@ -1,0 +1,14 @@
+/Users/cinfotech/Cinfotech learning hub/User Profile Console App/User profile COnsole APP/bin/Debug/net10.0/User profile COnsole APP
+/Users/cinfotech/Cinfotech learning hub/User Profile Console App/User profile COnsole APP/bin/Debug/net10.0/User profile COnsole APP.deps.json
+/Users/cinfotech/Cinfotech learning hub/User Profile Console App/User profile COnsole APP/bin/Debug/net10.0/User profile COnsole APP.runtimeconfig.json
+/Users/cinfotech/Cinfotech learning hub/User Profile Console App/User profile COnsole APP/bin/Debug/net10.0/User profile COnsole APP.dll
+/Users/cinfotech/Cinfotech learning hub/User Profile Console App/User profile COnsole APP/bin/Debug/net10.0/User profile COnsole APP.pdb
+/Users/cinfotech/Cinfotech learning hub/User Profile Console App/User profile COnsole APP/obj/Debug/net10.0/User profile COnsole APP.GeneratedMSBuildEditorConfig.editorconfig
+/Users/cinfotech/Cinfotech learning hub/User Profile Console App/User profile COnsole APP/obj/Debug/net10.0/User profile COnsole APP.AssemblyInfoInputs.cache
+/Users/cinfotech/Cinfotech learning hub/User Profile Console App/User profile COnsole APP/obj/Debug/net10.0/User profile COnsole APP.AssemblyInfo.cs
+/Users/cinfotech/Cinfotech learning hub/User Profile Console App/User profile COnsole APP/obj/Debug/net10.0/User profile COnsole APP.csproj.CoreCompileInputs.cache
+/Users/cinfotech/Cinfotech learning hub/User Profile Console App/User profile COnsole APP/obj/Debug/net10.0/User profile COnsole APP.dll
+/Users/cinfotech/Cinfotech learning hub/User Profile Console App/User profile COnsole APP/obj/Debug/net10.0/refint/User profile COnsole APP.dll
+/Users/cinfotech/Cinfotech learning hub/User Profile Console App/User profile COnsole APP/obj/Debug/net10.0/User profile COnsole APP.pdb
+/Users/cinfotech/Cinfotech learning hub/User Profile Console App/User profile COnsole APP/obj/Debug/net10.0/User profile COnsole APP.genruntimeconfig.cache
+/Users/cinfotech/Cinfotech learning hub/User Profile Console App/User profile COnsole APP/obj/Debug/net10.0/ref/User profile COnsole APP.dll
